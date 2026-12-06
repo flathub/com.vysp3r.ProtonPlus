@@ -65,8 +65,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Vysp3r/ProtonPlus.git
-        tag: v0.6.9
-        commit: f2ce8b5234442370d278f4d9d7c0cd3ffa35224a
+        tag: v0.6.10
+        commit: bb0cefe0455193b4e118dd8f58a8685142bb1a74
         x-checker-data:
           type: git
           tag-pattern: ^v(\d+\.\d+\.\d+(?:-[0-9A-Za-z.\-]+)?)$
